@@ -1,0 +1,9 @@
+$schema: https://azureml.schemas.microsoft.com/latest/commandJob.schema.json
+code: src
+command: python train-model.py
+inputs:
+  training_data:
+    type: uri_file
+    path: azureml:diabetes-data@latest
+environment: azureml:AzureML-sklearn-0.24
+compute: cpu-cluster
