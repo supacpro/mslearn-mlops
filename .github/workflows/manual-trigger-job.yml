@@ -2,6 +2,9 @@ name: Manually triggered Azure ML job
 
 on:
   workflow_dispatch:
+  pull_request:
+    branches:
+      - main
 
 jobs:
   build:
